@@ -37,7 +37,7 @@
   "scripts": {
     "build": "tsup",
     "typecheck": "tsc --noEmit",
-    "test": "tsup --config tsup.test.config.ts && node --test dist-test/mount.test.js",
+    "test": "tsup --config tsup.test.config.ts && node --test \"dist-test/*.test.js\"",
     "clean": "rm -rf dist dist-test",
     "prepublishOnly": "npm run build && npm run typecheck"
   },
@@ -53,6 +53,9 @@
     "react": "^19.0.0",
     "tsup": "^8.0.0",
     "typescript": "^5.0.0"
+  },
+  "overrides": {
+    "esbuild": "^0.28.1"
   },
   "publishConfig": {
     "access": "public"

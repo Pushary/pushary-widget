@@ -1,7 +1,7 @@
 import { defineConfig } from 'tsup'
 
 export default defineConfig({
-  entry: ['src/mount.test.ts'],
+  entry: ['src/*.test.ts'],
   outDir: 'dist-test',
   format: ['esm'],
   external: ['happy-dom'],
